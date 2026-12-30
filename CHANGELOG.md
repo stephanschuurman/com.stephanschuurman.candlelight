@@ -4,6 +4,7 @@ All notable changes to this project are documented here.
 
 ## Unreleased
 Upcoming items (new devices, fixes, known issues):
+- Added Tchibo and TEDi NEC address 0x80 candle profiles.
 - Add more brands
 
 ## 0.1.10 (build 12) - Test

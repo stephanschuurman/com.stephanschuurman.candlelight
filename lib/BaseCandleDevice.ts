@@ -88,7 +88,7 @@ export abstract class BaseCandleDevice extends Homey.Device {
   async onCapabilityOn(value: boolean, opts: any): Promise<void> {
     this.log(`[${this.constructor.name}] onCapabilityOn`);
     const { onCommand } = this.getOnOffCommands();
-    await this.ir.sendCommandRawQueued(onCommand);
+    await this.ir.sendCommandRawQueued(onCommand, this.getCommands().ADDRESS);
     await this.updateOnOffState(true);
   }
 
@@ -98,7 +98,7 @@ export abstract class BaseCandleDevice extends Homey.Device {
   async onCapabilityOff(value: boolean, opts: any): Promise<void> {
     this.log(`[${this.constructor.name}] onCapabilityOff`);
     const { offCommand } = this.getOnOffCommands();
-    await this.ir.sendCommandRawQueued(offCommand);
+    await this.ir.sendCommandRawQueued(offCommand, this.getCommands().ADDRESS);
     await this.updateOnOffState(false);
   }
 
@@ -108,7 +108,7 @@ export abstract class BaseCandleDevice extends Homey.Device {
   async onCapabilityOnOff(value: boolean, opts: any): Promise<void> {
     this.log(`[${this.constructor.name}] onCapabilityOnOff -> ${value ? 'ON' : 'OFF'}`);
     const { onCommand, offCommand } = this.getOnOffCommands();
-    await this.ir.sendCommandRawQueued(value ? onCommand : offCommand);
+    await this.ir.sendCommandRawQueued(value ? onCommand : offCommand, this.getCommands().ADDRESS);
     await this.updateOnOffState(value);
   }
 
@@ -129,9 +129,9 @@ export abstract class BaseCandleDevice extends Homey.Device {
 
     if (this.getSetting('send_on_before_timer')) {
       const { onCommand } = this.getOnOffCommands();
-      await this.ir.sendCommandRawQueued(onCommand);
+      await this.ir.sendCommandRawQueued(onCommand, this.getCommands().ADDRESS);
     }
-    await this.ir.sendCommandRawQueued(commandCode);
+    await this.ir.sendCommandRawQueued(commandCode, this.getCommands().ADDRESS);
   }
 
   /**

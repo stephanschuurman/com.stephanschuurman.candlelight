@@ -39,9 +39,9 @@ class Infrared extends Homey.SimpleClass {
     }
   }
 
-  async sendCommandRaw(commandCode: number): Promise<boolean> {
+  async sendCommandRaw(commandCode: number, address: number = 0x00): Promise<boolean> {
     try {
-      const frameData = IRUtils.necCommandToHomeyBits(commandCode);
+      const frameData = IRUtils.necCommandToHomeyBits(commandCode, address);
       if (!frameData) {
         throw new Error(`Unknown command: ${commandCode}`);
       }
@@ -74,8 +74,8 @@ class Infrared extends Homey.SimpleClass {
    * Versie van sendCommandRaw met queue en rate limit
    * Gebruikt dezelfde commandCode argument maar loopt via sendRawCommand()
    */
-  async sendCommandRawQueued(commandCode: number): Promise<boolean> {
-    const frameData = IRUtils.necCommandToHomeyBits(commandCode);
+  async sendCommandRawQueued(commandCode: number, address: number = 0x00): Promise<boolean> {
+    const frameData = IRUtils.necCommandToHomeyBits(commandCode, address);
     if (!frameData) {
       const errorMsg = `Unknown IR command: 0x${commandCode.toString(16).toUpperCase()}`;
       this.device.error(errorMsg);

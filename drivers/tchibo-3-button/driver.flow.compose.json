@@ -1,0 +1,7 @@
+{
+  "actions": [
+    { "id": "tchibo-3-button_on", "title": { "en": "Switch Tchibo candles on", "nl": "Zet Tchibo-kaarsen aan" } },
+    { "id": "tchibo-3-button_off", "title": { "en": "Switch Tchibo candles off", "nl": "Zet Tchibo-kaarsen uit" } },
+    { "id": "tchibo-3-button_timer", "title": { "en": "Set the Tchibo 6-hour timer", "nl": "Stel de Tchibo-timer van 6 uur in" } }
+  ]
+}
