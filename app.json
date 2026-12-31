@@ -2963,6 +2963,116 @@
         ]
       },
       {
+        "id": "juno-3-button_on",
+        "title": {
+          "en": "Switch LED candles on",
+          "nl": "Zet de LED kaarsen aan",
+          "fr": "Allumer les bougies LED",
+          "de": "LED-Kerzen einschalten",
+          "da": "Tænd LED-lysene",
+          "es": "Enciende las velas LED",
+          "it": "Accendi le candele LED",
+          "no": "Slå på LED-lysene",
+          "sv": "Slå på LED-ljusen",
+          "pl": "Włącz świece LED",
+          "ru": "Включить светодиодные свечи",
+          "ko": "LED 캔들을 켭니다",
+          "ar": "تشغيل شموع LED"
+        },
+        "titleFormatted": {
+          "en": "Switch the LED candles on",
+          "nl": "Zet de LED kaarsen aan",
+          "fr": "Allumer les bougies LED",
+          "de": "LED-Kerzen einschalten",
+          "da": "Tænd LED-lysene",
+          "es": "Enciende las velas LED",
+          "it": "Accendi le candele LED",
+          "no": "Slå på LED-lysene",
+          "sv": "Slå på LED-ljusen",
+          "pl": "Włącz świece LED",
+          "ru": "Включить светодиодные свечи",
+          "ko": "LED 캔들을 켭니다",
+          "ar": "تشغيل شموع LED"
+        },
+        "hint": {
+          "en": "This action switches the LED candles on.",
+          "nl": "Deze actie zet de LED kaarsen aan.",
+          "fr": "Cette action allume les bougies LED.",
+          "de": "Diese Aktion schaltet die LED-Kerzen ein.",
+          "da": "Denne handling tænder LED-lysene.",
+          "es": "Esta acción enciende las velas LED.",
+          "it": "Questa azione accende le candele LED.",
+          "no": "Denne handlingen slår på LED-lysene.",
+          "sv": "Den här åtgärden slår på LED-ljusen.",
+          "pl": "Ta akcja włącza świece LED.",
+          "ru": "Это действие включает светодиодные свечи.",
+          "ko": "이 작업은 LED 캔들을 켭니다.",
+          "ar": "يقوم هذا الإجراء بتشغيل شموع LED."
+        },
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=juno-3-button"
+          }
+        ]
+      },
+      {
+        "id": "juno-3-button_off",
+        "title": {
+          "en": "Switch LED candles off",
+          "nl": "Zet de LED kaarsen uit",
+          "fr": "Éteindre les bougies LED",
+          "de": "LED-Kerzen ausschalten",
+          "da": "Sluk LED-lysene",
+          "es": "Apaga las velas LED",
+          "it": "Spegni le candele LED",
+          "no": "Slå av LED-lysene",
+          "sv": "Slå av LED-ljusen",
+          "pl": "Wyłącz świece LED",
+          "ru": "Выключить светодиодные свечи",
+          "ko": "LED 캔들을 끕니다",
+          "ar": "إيقاف تشغيل شموع LED"
+        },
+        "titleFormatted": {
+          "en": "Switch the LED candles off",
+          "nl": "Zet de LED kaarsen uit",
+          "fr": "Éteindre les bougies LED",
+          "de": "LED-Kerzen ausschalten",
+          "da": "Sluk LED-lysene",
+          "es": "Apaga las velas LED",
+          "it": "Spegni le candele LED",
+          "no": "Slå av LED-lysene",
+          "sv": "Slå av LED-ljusen",
+          "pl": "Wyłącz świece LED",
+          "ru": "Выключить светодиодные свечи",
+          "ko": "LED 캔들을 끕니다",
+          "ar": "إيقاف تشغيل شموع LED"
+        },
+        "hint": {
+          "en": "This action switches the LED candles off.",
+          "nl": "Deze actie zet de LED kaarsen uit.",
+          "fr": "Cette action éteint les bougies LED.",
+          "de": "Diese Aktion schaltet die LED-Kerzen aus.",
+          "da": "Denne handling slukker LED-lysene.",
+          "es": "Esta acción apaga las velas LED.",
+          "it": "Questa azione spegne le candele LED.",
+          "no": "Denne handlingen slår av LED-lysene.",
+          "sv": "Den här åtgärden slår av LED-ljusen.",
+          "pl": "Ta akcja wyłącza świece LED.",
+          "ru": "Это действие выключает светодиодные свечи.",
+          "ko": "이 작업은 LED 캔들을 끕니다.",
+          "ar": "يقوم هذا الإجراء بإيقاف تشغيل شموع LED."
+        },
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=juno-3-button"
+          }
+        ]
+      },
+      {
         "id": "lumineo-3-button_on",
         "title": {
           "en": "Switch LED candles on",
@@ -6292,6 +6402,170 @@
     },
     {
       "name": {
+        "en": "JUNO 3 Button",
+        "nl": "JUNO 3 Knoppen",
+        "fr": "JUNO 3 Boutons",
+        "de": "JUNO 3 Tasten",
+        "da": "JUNO 3 Knapper",
+        "es": "JUNO 3 Botones",
+        "it": "JUNO 3 Pulsanti",
+        "no": "JUNO 3 Knapper",
+        "sv": "JUNO 3 Knappar",
+        "pl": "JUNO 3 Przyciski",
+        "ru": "JUNO 3 Кнопки",
+        "ko": "JUNO 3 버튼",
+        "ar": "JUNO 3 أزرار"
+      },
+      "class": "light",
+      "capabilities": [
+        "onoff",
+        "button.on",
+        "button.off"
+      ],
+      "capabilitiesOptions": {
+        "onoff": {
+          "uiQuickAction": true
+        },
+        "button.on": {
+          "uiQuickAction": false,
+          "title": {
+            "en": "On",
+            "nl": "Aan",
+            "fr": "Allumer",
+            "de": "An",
+            "da": "Tænd",
+            "es": "Encender",
+            "it": "Accendi",
+            "no": "På",
+            "sv": "På",
+            "pl": "Włącz",
+            "ru": "Вкл.",
+            "ko": "켜기",
+            "ar": "تشغيل"
+          }
+        },
+        "button.off": {
+          "uiQuickAction": false,
+          "title": {
+            "en": "Off",
+            "nl": "Uit",
+            "fr": "Éteindre",
+            "de": "Aus",
+            "da": "Sluk",
+            "es": "Apagar",
+            "it": "Spegni",
+            "no": "Av",
+            "sv": "Av",
+            "pl": "Wyłącz",
+            "ru": "Выкл.",
+            "ko": "끄기",
+            "ar": "إيقاف"
+          }
+        }
+      },
+      "platforms": [
+        "local"
+      ],
+      "connectivity": [
+        "infrared"
+      ],
+      "infrared": {
+        "satelliteMode": true
+      },
+      "images": {
+        "small": "/drivers/juno-3-button/assets/images/small.png",
+        "large": "/drivers/juno-3-button/assets/images/large.png",
+        "xlarge": "/drivers/juno-3-button/assets/images/xlarge.png"
+      },
+      "pair": [
+        {
+          "id": "device_add_custom",
+          "options": {
+            "title": "drivers.base.pair_title",
+            "instruction": "drivers.common.pair_instruction",
+            "deviceIdPrefix": "led_candle_",
+            "defaultDeviceName": {
+              "en": "JUNO LED Candles",
+              "nl": "JUNO LED-kaarsen",
+              "fr": "Bougies LED JUNO",
+              "de": "JUNO LED-Kerzen",
+              "da": "JUNO LED-lys",
+              "es": "Velas LED JUNO",
+              "it": "Candele LED JUNO",
+              "no": "JUNO LED-lys",
+              "sv": "JUNO LED-ljus",
+              "pl": "Świeczki LED JUNO",
+              "ru": "Светодиодные свечи JUNO",
+              "ko": "JUNO LED 캔들",
+              "ar": "شموع JUNO LED"
+            }
+          }
+        }
+      ],
+      "id": "juno-3-button",
+      "settings": [
+        {
+          "type": "group",
+          "label": {
+            "en": "IR Settings",
+            "nl": "IR Instellingen",
+            "fr": "Paramètres IR",
+            "de": "IR-Einstellungen",
+            "da": "IR-indstillinger",
+            "es": "Ajustes de IR",
+            "it": "Impostazioni IR",
+            "no": "IR-innstillinger",
+            "sv": "IR-inställningar",
+            "pl": "Ustawienia IR",
+            "ru": "Настройки ИК",
+            "ko": "IR 설정",
+            "ar": "إعدادات IR"
+          },
+          "children": [
+            {
+              "id": "ir_repetitions",
+              "type": "number",
+              "label": {
+                "en": "Repetitions",
+                "nl": "Herhalingen",
+                "fr": "Répétitions",
+                "de": "Wiederholungen",
+                "da": "Gentagelser",
+                "es": "Repeticiones",
+                "it": "Ripetizioni",
+                "no": "Gjentakelser",
+                "sv": "Upprepningar",
+                "pl": "Powtórzenia",
+                "ru": "Повторы",
+                "ko": "반복",
+                "ar": "التكرارات"
+              },
+              "hint": {
+                "en": "Number of times to repeat IR commands (1-10). Higher values improve reliability but may slow down response.",
+                "nl": "Aantal keren om IR commando's te herhalen (1-10). Hogere waardes verbeteren betrouwbaarheid maar kunnen respons vertragen.",
+                "fr": "Nombre de répétitions des commandes IR (1-10). Des valeurs plus élevées améliorent la fiabilité mais peuvent ralentir la réponse.",
+                "de": "Anzahl der Wiederholungen von IR-Befehlen (1-10). Höhere Werte verbessern die Zuverlässigkeit, können aber die Reaktionszeit verlangsamen.",
+                "da": "Antal gange IR-kommandoer skal gentages (1-10). Højere værdier forbedrer pålideligheden, men kan gøre svaret langsommere.",
+                "es": "Número de veces que se repiten los comandos IR (1-10). Valores más altos mejoran la fiabilidad, pero pueden ralentizar la respuesta.",
+                "it": "Numero di volte in cui ripetere i comandi IR (1-10). Valori più alti migliorano l'affidabilità, ma possono rallentare la risposta.",
+                "no": "Antall ganger IR-kommandoer skal gjentas (1-10). Høyere verdier forbedrer påliteligheten, men kan gjøre responsen tregere.",
+                "sv": "Antal gånger IR-kommandon ska upprepas (1–10). Högre värden förbättrar tillförlitligheten men kan göra responsen långsammare.",
+                "pl": "Liczba powtórzeń komend IR (1–10). Wyższe wartości poprawiają niezawodność, ale mogą spowolnić reakcję.",
+                "ru": "Сколько раз повторять ИК-команды (1–10). Более высокие значения повышают надёжность, но могут замедлить отклик.",
+                "ko": "IR 명령을 반복할 횟수(1~10)입니다. 값이 높을수록 신뢰성은 좋아지지만 응답이 느려질 수 있어요.",
+                "ar": "عدد مرات تكرار أوامر IR ‏(1-10). القيم الأعلى تحسّن الاعتمادية لكنها قد تبطّئ الاستجابة."
+              },
+              "value": 1,
+              "min": 1,
+              "max": 10,
+              "step": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
         "en": "Lumineo 3 Button",
         "nl": "Lumineo 3 Knoppen",
         "fr": "Lumineo 3 Boutons",
@@ -6741,20 +7015,6 @@
             "en": "Off",
             "nl": "Uit",
             "no": "Av"
-          }
-        },
-        "button.4h": {
-          "title": {
-            "en": "Timer 4 hours",
-            "nl": "Timer 4 uur",
-            "no": "Tidtaker 4 timer"
-          }
-        },
-        "button.8h": {
-          "title": {
-            "en": "Timer 8 hours",
-            "nl": "Timer 8 uur",
-            "no": "Tidtaker 8 timer"
           }
         }
       },

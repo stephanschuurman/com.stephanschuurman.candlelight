@@ -210,6 +210,15 @@ export const IR_COMMANDS = {
   } as const,
 
   /**
+   * JUNO (JUNOfires) - 3 Button
+   * Protocol: NEC, Address: 0x00
+   */
+  JUNO_3_BUTTON: {
+    ON: 0x01,
+    OFF: 0x05,
+  } as const,
+
+  /**
    * Anna's Collection - 10 Button, Black Remote
    * Protocol: NEC, Address: 0x00
    */

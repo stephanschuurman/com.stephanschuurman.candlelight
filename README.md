@@ -39,6 +39,7 @@ See [docs/ir-codes.md](docs/ir-codes.md) for complete IR command documentation.
 | Action | 3210507, [3221633](https://shop.action.com/nl-nl/p/8721184890585/luxe-set-ledkaarsen-7-delig-taupe), [3221634](https://shop.action.com/nl-nl/p/8721184890561/luxe-set-ledkaarsen-7-delig-rood) | NEC | On/Off, Dim, 2/4/6/8h timers | Mascot Online B.V., model AO-LL-CDLS01-T
 | HEMA | 13550076, 13550089, 13550123, 13550124, 13550125, 13550128, 13550129, 13550134, 13550140, 13550143 | NEC | On/Off, 2/4/6/8h timers | Seems rebranded Taizhou Sparkle
 | Deluxe Homeart | `None Tested` | NEC | On/Off, 2/4/6/8h timers | 
+| JUNO | JUNOfires | NEC address 0x00 | On/Off |
 | Lun | S/N 7151131 - 7974 | NEC address 0x00 | On/Off, candidate 4/8h timers | Nordic Season Products AS, Norway
 | Tchibo | 761239 | NEC address 0x80 | On/Off, 6h timer | 4 real-wax LED candles
 | TEDi | 3133801291 | NEC address 0x80 | On/Off, 4/8h timers, mode, multicolor, 12 fixed colors | 2 RGB real-wax LED candles

@@ -1,0 +1,103 @@
+{
+  "name": {
+    "en": "JUNO 3 Button",
+    "nl": "JUNO 3 Knoppen",
+    "fr": "JUNO 3 Boutons",
+    "de": "JUNO 3 Tasten",
+    "da": "JUNO 3 Knapper",
+    "es": "JUNO 3 Botones",
+    "it": "JUNO 3 Pulsanti",
+    "no": "JUNO 3 Knapper",
+    "sv": "JUNO 3 Knappar",
+    "pl": "JUNO 3 Przyciski",
+    "ru": "JUNO 3 Кнопки",
+    "ko": "JUNO 3 버튼",
+    "ar": "JUNO 3 أزرار"
+  },
+  "class": "light",
+  "capabilities": [
+    "onoff",
+    "button.on",
+    "button.off"
+  ],
+  "capabilitiesOptions": {
+    "onoff": {
+      "uiQuickAction": true
+    },
+    "button.on": {
+      "uiQuickAction": false,
+      "title": {
+        "en": "On",
+        "nl": "Aan",
+        "fr": "Allumer",
+        "de": "An",
+        "da": "Tænd",
+        "es": "Encender",
+        "it": "Accendi",
+        "no": "På",
+        "sv": "På",
+        "pl": "Włącz",
+        "ru": "Вкл.",
+        "ko": "켜기",
+        "ar": "تشغيل"
+      }
+    },
+    "button.off": {
+      "uiQuickAction": false,
+      "title": {
+        "en": "Off",
+        "nl": "Uit",
+        "fr": "Éteindre",
+        "de": "Aus",
+        "da": "Sluk",
+        "es": "Apagar",
+        "it": "Spegni",
+        "no": "Av",
+        "sv": "Av",
+        "pl": "Wyłącz",
+        "ru": "Выкл.",
+        "ko": "끄기",
+        "ar": "إيقاف"
+      }
+    }
+  },
+  "platforms": [
+    "local"
+  ],
+  "connectivity": [
+    "infrared"
+  ],
+  "infrared": {
+    "satelliteMode": true
+  },
+  "images": {
+    "small": "{{driverAssetsPath}}/images/small.png",
+    "large": "{{driverAssetsPath}}/images/large.png",
+    "xlarge": "{{driverAssetsPath}}/images/xlarge.png"
+  },
+  "pair": [
+    {
+      "id": "device_add_custom",
+      "options": {
+        "title": "drivers.base.pair_title",
+        "instruction": "drivers.common.pair_instruction",
+        "deviceIdPrefix": "led_candle_",
+        "defaultDeviceName": {
+          "en": "JUNO LED Candles",
+          "nl": "JUNO LED-kaarsen",
+          "fr": "Bougies LED JUNO",
+          "de": "JUNO LED-Kerzen",
+          "da": "JUNO LED-lys",
+          "es": "Velas LED JUNO",
+          "it": "Candele LED JUNO",
+          "no": "JUNO LED-lys",
+          "sv": "JUNO LED-ljus",
+          "pl": "Świeczki LED JUNO",
+          "ru": "Светодиодные свечи JUNO",
+          "ko": "JUNO LED 캔들",
+          "ar": "شموع JUNO LED"
+        }
+      }
+    }
+  ]
+}
