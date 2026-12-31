@@ -1,0 +1,10 @@
+[
+  {
+    "type": "group",
+    "label": { "en": "IR Settings", "nl": "IR-instellingen" },
+    "children": [
+      { "id": "ir_repetitions", "type": "number", "label": { "en": "Repetitions", "nl": "Herhalingen" }, "hint": { "en": "Separate repetitions are used for reliability. 10 is recommended for on/off and fixed colors.", "nl": "Afzonderlijke herhalingen verbeteren de betrouwbaarheid. 10 wordt aanbevolen voor aan/uit en vaste kleuren." }, "value": 10, "min": 1, "max": 10, "step": 1 },
+      { "id": "send_on_before_timer", "type": "checkbox", "label": { "en": "Send ON before timer command", "nl": "Stuur AAN voor timercommando" }, "value": false }
+    ]
+  }
+]

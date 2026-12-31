@@ -1,0 +1,22 @@
+{
+  "actions": [
+    { "id": "tedi-18-button_on", "title": { "en": "Switch TEDi candles on", "nl": "Zet TEDi-kaarsen aan" } },
+    { "id": "tedi-18-button_off", "title": { "en": "Switch TEDi candles off", "nl": "Zet TEDi-kaarsen uit" } },
+    { "id": "tedi-18-button_4h", "title": { "en": "Set the TEDi 4-hour timer", "nl": "Stel de TEDi-timer van 4 uur in" } },
+    { "id": "tedi-18-button_8h", "title": { "en": "Set the TEDi 8-hour timer", "nl": "Stel de TEDi-timer van 8 uur in" } },
+    { "id": "tedi-18-button_mode", "title": { "en": "Change TEDi mode", "nl": "Wijzig TEDi-modus" } },
+    { "id": "tedi-18-button_multicolor", "title": { "en": "Set TEDi multicolor", "nl": "Stel TEDi in op veelkleurig" } },
+    { "id": "tedi-18-button_red", "title": { "en": "Set TEDi to red", "nl": "Stel TEDi in op rood" } },
+    { "id": "tedi-18-button_green", "title": { "en": "Set TEDi to green", "nl": "Stel TEDi in op groen" } },
+    { "id": "tedi-18-button_dark_blue", "title": { "en": "Set TEDi to dark blue", "nl": "Stel TEDi in op donkerblauw" } },
+    { "id": "tedi-18-button_white", "title": { "en": "Set TEDi to white", "nl": "Stel TEDi in op wit" } },
+    { "id": "tedi-18-button_light_green", "title": { "en": "Set TEDi to light green", "nl": "Stel TEDi in op lichtgroen" } },
+    { "id": "tedi-18-button_azure_blue", "title": { "en": "Set TEDi to azure blue", "nl": "Stel TEDi in op azuurblauw" } },
+    { "id": "tedi-18-button_yellow", "title": { "en": "Set TEDi to yellow", "nl": "Stel TEDi in op geel" } },
+    { "id": "tedi-18-button_cyan", "title": { "en": "Set TEDi to cyan", "nl": "Stel TEDi in op cyaan" } },
+    { "id": "tedi-18-button_magenta", "title": { "en": "Set TEDi to magenta", "nl": "Stel TEDi in op magenta" } },
+    { "id": "tedi-18-button_lilac", "title": { "en": "Set TEDi to lilac", "nl": "Stel TEDi in op lila" } },
+    { "id": "tedi-18-button_royal_blue", "title": { "en": "Set TEDi to royal blue", "nl": "Stel TEDi in op koningsblauw" } },
+    { "id": "tedi-18-button_pink", "title": { "en": "Set TEDi to pink", "nl": "Stel TEDi in op roze" } }
+  ]
+}

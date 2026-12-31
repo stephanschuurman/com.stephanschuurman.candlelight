@@ -75,6 +75,8 @@ module.exports = class CandleLightApp extends Homey.App {
       'lumineo-3-button',
       'anna-2-button',
       'anna-10-button',
+      'tchibo-3-button',
+      'tedi-18-button',
     ];
   }
 

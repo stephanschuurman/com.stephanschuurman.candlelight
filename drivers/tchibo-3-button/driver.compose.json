@@ -1,0 +1,28 @@
+{
+  "name": { "en": "Tchibo 3 Button", "nl": "Tchibo 3 Knoppen" },
+  "class": "light",
+  "capabilities": ["onoff", "button.on", "button.off", "button.6h"],
+  "capabilitiesOptions": {
+    "onoff": { "uiQuickAction": true },
+    "button.on": { "uiQuickAction": false, "title": { "en": "On", "nl": "Aan" } },
+    "button.off": { "uiQuickAction": false, "title": { "en": "Off", "nl": "Uit" } },
+    "button.6h": { "title": { "en": "Timer 6 hours", "nl": "Timer 6 uur" } }
+  },
+  "platforms": ["local"],
+  "connectivity": ["infrared"],
+  "infrared": { "satelliteMode": true },
+  "images": {
+    "small": "/drivers/action-3-button/assets/images/small.png",
+    "large": "/drivers/action-3-button/assets/images/large.png",
+    "xlarge": "/drivers/action-3-button/assets/images/xlarge.png"
+  },
+  "pair": [{
+    "id": "device_add_custom",
+    "options": {
+      "title": "drivers.base.pair_title",
+      "instruction": "drivers.common.pair_instruction",
+      "deviceIdPrefix": "tchibo_",
+      "defaultDeviceName": { "en": "Tchibo LED Candles", "nl": "Tchibo LED-kaarsen" }
+    }
+  }]
+}

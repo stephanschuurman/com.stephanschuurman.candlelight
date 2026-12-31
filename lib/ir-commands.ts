@@ -4,6 +4,7 @@
  */
 
 export interface CommandSet {
+  ADDRESS?: number;
   ON: number;
   OFF: number;
   TIMER_2H?: number;
@@ -21,6 +22,20 @@ export interface CommandSet {
   MODE_6?: number;
   MODE_7?: number;
   MODE_8?: number;
+  MODE?: number;
+  MULTICOLOR?: number;
+  COLOR_RED?: number;
+  COLOR_GREEN?: number;
+  COLOR_DARK_BLUE?: number;
+  COLOR_WHITE?: number;
+  COLOR_LIGHT_GREEN?: number;
+  COLOR_AZURE_BLUE?: number;
+  COLOR_YELLOW?: number;
+  COLOR_CYAN?: number;
+  COLOR_MAGENTA?: number;
+  COLOR_LILAC?: number;
+  COLOR_ROYAL_BLUE?: number;
+  COLOR_PINK?: number;
   DIM_DOWN?: number;
   DIM_UP?: number;
 }
@@ -29,6 +44,42 @@ export interface CommandSet {
  * Centralized IR command codes for all supported candle brands
  */
 export const IR_COMMANDS = {
+  /**
+   * Tchibo - 3 Button, 4 LED real-wax candles
+   * Protocol: NEC, Address: 0x80
+   */
+  TCHIBO_3_BUTTON: {
+    ADDRESS: 0x80,
+    ON: 0x1A,
+    OFF: 0x02,
+    TIMER_6H: 0x05,
+  } as const,
+
+  /**
+   * TEDi - 18 Button RGB LED real-wax candles
+   * Protocol: NEC, Address: 0x80
+   */
+  TEDI_18_BUTTON: {
+    ADDRESS: 0x80,
+    ON: 0x12,
+    OFF: 0x1A,
+    TIMER_4H: 0x01,
+    TIMER_8H: 0x02,
+    MODE: 0x1E,
+    MULTICOLOR: 0x03,
+    COLOR_RED: 0x04,
+    COLOR_GREEN: 0x05,
+    COLOR_DARK_BLUE: 0x06,
+    COLOR_WHITE: 0x07,
+    COLOR_LIGHT_GREEN: 0x08,
+    COLOR_AZURE_BLUE: 0x09,
+    COLOR_YELLOW: 0x0A,
+    COLOR_CYAN: 0x1B,
+    COLOR_MAGENTA: 0x1F,
+    COLOR_LILAC: 0x0C,
+    COLOR_ROYAL_BLUE: 0x0D,
+    COLOR_PINK: 0x0E,
+  } as const,
   /**
    * HEMA rechargeable LED tealights
    * Manufacturer: Taizhou Sparkle Lights Co., Ltd - BAT-LEDS01

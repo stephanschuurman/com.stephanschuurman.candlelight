@@ -4,10 +4,13 @@ All notable changes to this project are documented here.
 
 ## Unreleased
 Upcoming items (new devices, fixes, known issues):
+- Added Tchibo and TEDi NEC address 0x80 candle profiles.
 - Add more brands
 
+## 0.1.10 (build 12) - Test
+- Added flow card (for FlinQ LED candles) to link with another app (like Broadlink) to transmit the commands remotely.
 
-## 0.1.9 (build 11) - Test
+## 0.1.9 (build 11) - Released
 - Bugfixes for FlinQ LED candles (after test by Danny Focquaert).
 
 ## 0.1.8 (build 10) - Test

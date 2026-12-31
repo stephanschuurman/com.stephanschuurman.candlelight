@@ -1,0 +1,47 @@
+{
+  "name": { "en": "TEDi RGB 18 Button", "nl": "TEDi RGB 18 Knoppen" },
+  "class": "light",
+  "capabilities": [
+    "onoff", "button.on", "button.off", "button.4h", "button.8h", "button.mode", "button.multicolor",
+    "button.red", "button.green", "button.dark_blue", "button.white", "button.light_green", "button.azure_blue",
+    "button.yellow", "button.cyan", "button.magenta", "button.lilac", "button.royal_blue", "button.pink"
+  ],
+  "capabilitiesOptions": {
+    "onoff": { "uiQuickAction": true },
+    "button.on": { "uiQuickAction": false, "title": { "en": "On", "nl": "Aan" } },
+    "button.off": { "uiQuickAction": false, "title": { "en": "Off", "nl": "Uit" } },
+    "button.4h": { "title": { "en": "Timer 4 hours", "nl": "Timer 4 uur" } },
+    "button.8h": { "title": { "en": "Timer 8 hours", "nl": "Timer 8 uur" } },
+    "button.mode": { "title": { "en": "Mode", "nl": "Modus" } },
+    "button.multicolor": { "title": { "en": "Multicolor", "nl": "Veelkleurig" } },
+    "button.red": { "title": { "en": "Red", "nl": "Rood" } },
+    "button.green": { "title": { "en": "Green", "nl": "Groen" } },
+    "button.dark_blue": { "title": { "en": "Dark blue", "nl": "Donkerblauw" } },
+    "button.white": { "title": { "en": "White", "nl": "Wit" } },
+    "button.light_green": { "title": { "en": "Light green", "nl": "Lichtgroen" } },
+    "button.azure_blue": { "title": { "en": "Azure blue", "nl": "Azuurblauw" } },
+    "button.yellow": { "title": { "en": "Yellow", "nl": "Geel" } },
+    "button.cyan": { "title": { "en": "Cyan", "nl": "Cyaan" } },
+    "button.magenta": { "title": { "en": "Magenta", "nl": "Magenta" } },
+    "button.lilac": { "title": { "en": "Lilac", "nl": "Lila" } },
+    "button.royal_blue": { "title": { "en": "Royal blue", "nl": "Koningsblauw" } },
+    "button.pink": { "title": { "en": "Pink", "nl": "Roze" } }
+  },
+  "platforms": ["local"],
+  "connectivity": ["infrared"],
+  "infrared": { "satelliteMode": true },
+  "images": {
+    "small": "{{driverAssetsPath}}/images/small.png",
+    "large": "{{driverAssetsPath}}/images/large.png",
+    "xlarge": "{{driverAssetsPath}}/images/xlarge.png"
+  },
+  "pair": [{
+    "id": "device_add_custom",
+    "options": {
+      "title": "drivers.base.pair_title",
+      "instruction": "drivers.common.pair_instruction",
+      "deviceIdPrefix": "tedi_",
+      "defaultDeviceName": { "en": "TEDi RGB LED Candles", "nl": "TEDi RGB LED-kaarsen" }
+    }
+  }]
+}
