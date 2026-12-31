@@ -1,0 +1,28 @@
+{
+  "actions": [
+    {
+      "id": "lun-8-button_on",
+      "title": { "en": "Switch Lun LED candles on", "nl": "Zet Lun LED-kaarsen aan", "no": "Slå på Lun LED-lys" },
+      "titleFormatted": { "en": "Switch Lun LED candles on", "nl": "Zet Lun LED-kaarsen aan", "no": "Slå på Lun LED-lys" }
+    },
+    {
+      "id": "lun-8-button_off",
+      "title": { "en": "Switch Lun LED candles off", "nl": "Zet Lun LED-kaarsen uit", "no": "Slå av Lun LED-lys" },
+      "titleFormatted": { "en": "Switch Lun LED candles off", "nl": "Zet Lun LED-kaarsen uit", "no": "Slå av Lun LED-lys" }
+    },
+    {
+      "id": "lun-8-button_timer",
+      "title": { "en": "Set Lun timer", "nl": "Stel Lun-timer in", "no": "Sett Lun-timer" },
+      "titleFormatted": { "en": "Set Lun timer to [[timer_cmd]]", "nl": "Stel Lun-timer in op [[timer_cmd]]", "no": "Sett Lun-timer til [[timer_cmd]]" },
+      "args": [{
+        "type": "dropdown",
+        "name": "timer_cmd",
+        "title": { "en": "duration", "nl": "duur", "no": "varighet" },
+        "values": [
+          { "id": "4h", "title": { "en": "4 hours", "nl": "4 uur", "no": "4 timer" } },
+          { "id": "8h", "title": { "en": "8 hours", "nl": "8 uur", "no": "8 timer" } }
+        ]
+      }]
+    }
+  ]
+}

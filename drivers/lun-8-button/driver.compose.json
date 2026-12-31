@@ -1,0 +1,29 @@
+{
+  "name": { "en": "Lun 8 Button", "nl": "Lun 8 Knoppen", "no": "Lun 8 Knapper" },
+  "class": "light",
+  "capabilities": ["onoff", "button.on", "button.off", "button.4h", "button.8h"],
+  "capabilitiesOptions": {
+    "onoff": { "uiQuickAction": true },
+    "button.on": { "uiQuickAction": false, "title": { "en": "On", "nl": "Aan", "no": "På" } },
+    "button.off": { "uiQuickAction": false, "title": { "en": "Off", "nl": "Uit", "no": "Av" } },
+    "button.4h": { "title": { "en": "Timer 4 hours", "nl": "Timer 4 uur", "no": "Tidtaker 4 timer" } },
+    "button.8h": { "title": { "en": "Timer 8 hours", "nl": "Timer 8 uur", "no": "Tidtaker 8 timer" } }
+  },
+  "platforms": ["local"],
+  "connectivity": ["infrared"],
+  "infrared": { "satelliteMode": true },
+  "images": {
+    "small": "{{driverAssetsPath}}/images/small.png",
+    "large": "{{driverAssetsPath}}/images/large.png",
+    "xlarge": "{{driverAssetsPath}}/images/xlarge.png"
+  },
+  "pair": [{
+    "id": "device_add_custom",
+    "options": {
+      "title": "drivers.base.pair_title",
+      "instruction": "drivers.common.pair_instruction",
+      "deviceIdPrefix": "lun_",
+      "defaultDeviceName": { "en": "Lun LED Candles", "nl": "Lun LED-kaarsen", "no": "Lun LED-lys" }
+    }
+  }]
+}

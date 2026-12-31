@@ -117,6 +117,33 @@ The item is also sold under the house brand of HEMA (a well-known Dutch departme
 
 ---
 
+## Lun - 8 Button Remote
+
+**Driver:** ./lun-8-button
+**Protocol:** NEC
+**Address:** 0x00
+
+| Button | CMD |
+|--------|-----|
+| ON | 0x12 |
+| OFF | 0x1E |
+| 4H (candidate) | 0x06 |
+| 8H (candidate) | 0x0A |
+
+The Candle, Light, brightness down, and brightness up commands have not yet been identified.
+The 0x07 code was seen once during a timed scan and is not confirmed.
+
+**Source:**
+- https://community.homey.app/t/app-pro-candlelight/146172/30
+
+### Product Information
+
+- Brand: Lun (Nordic Season Products AS, Norway)
+- Remote label: S/N 7151131 - 7974
+- Remote: 8 buttons: ON, OFF, 4H, 8H, Candle, Light, brightness down, brightness up
+
+---
+
 ## Lumineo - 3 Button Remote
 
 **Driver:** ./lumineo-3-button

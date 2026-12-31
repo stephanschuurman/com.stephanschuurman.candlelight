@@ -126,6 +126,20 @@ export const IR_COMMANDS = {
   } as const,
 
   /**
+   * Lun - 8 Button Remote
+   * Nordic Season Products AS, Norway
+   * Protocol: NEC, Address: 0x00
+   * ON and OFF are confirmed. The 4h and 8h timer assignments
+   * match the candidate codes reported for this remote.
+   */
+  LUN_8_BUTTON: {
+    ON: 0x12,
+    OFF: 0x1E,
+    TIMER_4H: 0x06,
+    TIMER_8H: 0x0A,
+  } as const,
+
+  /**
    * Lumiz Lantern
    * Protocol: NEC, Address: 0x00
    */
