@@ -5,9 +5,7 @@
   "capabilitiesOptions": {
     "onoff": { "uiQuickAction": true },
     "button.on": { "uiQuickAction": false, "title": { "en": "On", "nl": "Aan", "no": "På" } },
-    "button.off": { "uiQuickAction": false, "title": { "en": "Off", "nl": "Uit", "no": "Av" } },
-    "button.4h": { "title": { "en": "Timer 4 hours", "nl": "Timer 4 uur", "no": "Tidtaker 4 timer" } },
-    "button.8h": { "title": { "en": "Timer 8 hours", "nl": "Timer 8 uur", "no": "Tidtaker 8 timer" } }
+    "button.off": { "uiQuickAction": false, "title": { "en": "Off", "nl": "Uit", "no": "Av" } }
   },
   "platforms": ["local"],
   "connectivity": ["infrared"],
