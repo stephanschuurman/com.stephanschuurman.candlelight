@@ -4,10 +4,10 @@
    height="960"
    viewBox="0 0 960 960"
    version="1.1"
-   xmlns="http://www.w3.org/2000/svg"
-   xmlns:svg="http://www.w3.org/2000/svg">
-
-  <rect
+   id="svg1"
+	xmlns="http://www.w3.org/2000/svg"
+	xmlns:svg="http://www.w3.org/2000/svg">
+	<rect
      x="273.34842"
      y="35.514114"
      width="413.30316"
@@ -17,14 +17,23 @@
      stroke-width="40"
      id="border"
      style="fill-opacity:0" />
-  <circle
-     cx="480"
+
+	<circle
+     cx="372.13989"
      cy="151.78867"
      r="44.924255"
      id="button1" />
-  <circle
-     cx="480"
-     cy="362.6684"
+
+	<circle
+     cx="584.16046"
+     cy="151.78867"
      r="44.924255"
      id="button2" />
+
+	<circle
+     cx="478.150175"
+     cy="362.6684"
+     r="44.924255"
+     id="button3" />
+
 </svg>
