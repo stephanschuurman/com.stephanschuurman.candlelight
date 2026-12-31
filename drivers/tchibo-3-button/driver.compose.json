@@ -11,6 +11,11 @@
   "platforms": ["local"],
   "connectivity": ["infrared"],
   "infrared": { "satelliteMode": true },
+  "images": {
+    "small": "/drivers/action-3-button/assets/images/small.png",
+    "large": "/drivers/action-3-button/assets/images/large.png",
+    "xlarge": "/drivers/action-3-button/assets/images/xlarge.png"
+  },
   "pair": [{
     "id": "device_add_custom",
     "options": {
