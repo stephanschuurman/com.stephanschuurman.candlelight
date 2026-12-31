@@ -75,3 +75,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+# stephan@MacStudio ~/D/com.stephanschuurman.candlelight (add-lun-candle-profile)> python3 tools/resize-images.py driver --driver-name lun-8-button

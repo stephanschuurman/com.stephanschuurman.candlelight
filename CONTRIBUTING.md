@@ -42,6 +42,17 @@ npm install
 homey app run
 ```
 
+For the Python image resizing tool, create an isolated environment and
+install its dependencies:
+
+``` bash
+python3 -m venv tmp/image-tools-venv
+tmp/image-tools-venv/bin/python -m pip install -r tools/requirements.txt
+tmp/image-tools-venv/bin/python tools/resize-images.py driver --driver-name lun-8-button
+```
+
+The driver must have an `assets/images/native.png` input image.
+
 ## Thank You
 
 Your contributions help improve support for IR-based LED candles and
