@@ -42,5 +42,9 @@
   "0.1.10": {
     "en": "Added flow card (for FlinQ LED candles) to link with another app (like Broadlink) to transmit the commands remotely.",
     "nl": "Toegevoegd flow-kaart (voor FlinQ LED kaarsen) om te koppelen met een andere app (zoals Broadlink) om de commando's op afstand te verzenden."
+  },
+  "0.1.11": {
+    "en": "Added support for JUNO, Lun, Tchibo and TEDi LED candles.",
+    "nl": "Ondersteuning toegevoegd voor JUNO, Lun, Tchibo en TEDi LED-kaarsen."
   }
 }
